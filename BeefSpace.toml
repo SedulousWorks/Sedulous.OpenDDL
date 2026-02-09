@@ -1,0 +1,5 @@
+FileVersion = 1
+Projects = {"Sedulous.OpenDDL" = {Path = "."}, "Sedulous.OpenDDL.Tests" = {Path = "Sedulous.OpenDDL.Tests"}}
+
+[Workspace]
+StartupProject = "Sedulous.OpenDDL"
